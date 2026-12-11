@@ -20,6 +20,7 @@
       "url": "https://thehairqueen.github.io/akciya.html",
       "price": "120000",
       "priceCurrency": "KZT",
+      "validThrough": "2026-12-31",
       "seller": {
         "@id": "https://thehairqueen.github.io/#salon"
       },
@@ -90,7 +91,7 @@
       video.style.display = "none";
       document.querySelector("#video-unavailable").hidden = false;
     });
-    if (Date.now() >= Date.parse("2027-02-01T00:00:00+05:00")) {
+    if (Date.now() >= Date.parse("2027-01-01T00:00:00+05:00")) {
       document.querySelector("[data-hq-promo]").remove();
       document.querySelector("#promo-schema").remove();
       document.querySelector("meta[name=description]").content = "Архив предновогодней акции студии The Hair Queen в Астане.";
